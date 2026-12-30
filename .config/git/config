@@ -13,6 +13,7 @@
 	d	= diff --ignore-blank-lines --ignore-space-change
 	ds	= diff --ignore-blank-lines --ignore-space-change --staged
 	dd	= diff --name-status
+	dn	= diff --name-only
 	l	= log --oneline
 	l10	= log --oneline -10
 	ll	= log --name-status

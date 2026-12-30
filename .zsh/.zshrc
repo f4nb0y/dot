@@ -20,6 +20,7 @@ alias h='history 1'
 alias ll='ls -al'
 alias md=mkdir
 alias rd=rmdir
+alias tree='tree --condense --gitignore --noreport'
 
 bindkey -e
 bindkey ' ' magic-space
